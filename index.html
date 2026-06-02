@@ -482,7 +482,16 @@
 
     .product-card:hover::after { transform: scaleX(1); }
 
-    .product-emoji { font-size: 40px; margin-bottom: 16px; display: block; }
+    .product-img {
+      width: 100%; height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .product-card:hover .product-img { transform: scale(1.03); }
 
     .product-card h3 {
       font-family: 'Playfair Display', serif;
@@ -917,32 +926,32 @@
 
       <div class="products-grid">
         <div class="product-card reveal">
-          <span class="product-emoji">🧀</span>
+          <img class="product-img" src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600&q=80" alt="Peynir çeşitleri" />
           <h3>Peynir Çeşitleri</h3>
           <p>Gravyer, İsli Çerkez Peyniri, Lor, Kars Kaşarı ve daha fazlası. Yerli ve ithal peynirler.</p>
         </div>
         <div class="product-card reveal">
-          <span class="product-emoji">🥩</span>
+          <img class="product-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Et ve pastırma" />
           <h3>Et & Pastırma</h3>
           <p>Kayseri pastırması, salam, sucuk ve el işçiliğiyle hazırlanmış özel et ürünleri.</p>
         </div>
         <div class="product-card reveal">
-          <span class="product-emoji">🧈</span>
-          <h3>Tereyağı Çeşitleri</h3>
+          <img class="product-img" src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=600&q=80" alt="Tereyağı ve süt ürünleri" />
+          <h3>Tereyağı & Süt Ürünleri</h3>
           <p>İnek, koyun, keçi ve manda tereyağı. Jersey inek sütünden kefir ve doğal süt ürünleri.</p>
         </div>
         <div class="product-card reveal">
-          <span class="product-emoji">🍯</span>
+          <img class="product-img" src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600&q=80" alt="Bal ve doğal ürünler" />
           <h3>Bal & Doğal Ürünler</h3>
           <p>Baldudak, Anzer ve çam balı çeşitleri. Kuru incir, ceviz, hurma ve günkurusu ürünler.</p>
         </div>
         <div class="product-card reveal">
-          <span class="product-emoji">🐟</span>
+          <img class="product-img" src="https://images.unsplash.com/photo-1534482421-64566f976cfa?w=600&q=80" alt="Deniz ürünleri" />
           <h3>Deniz Ürünleri</h3>
           <p>Adana Karataş bölgesinden yeni sezon balık yumurtası ve seçkin deniz ürünleri.</p>
         </div>
         <div class="product-card reveal">
-          <span class="product-emoji">🌍</span>
+          <img class="product-img" src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600&q=80" alt="İthal ürünler" />
           <h3>İthal Ürünler</h3>
           <p>Duplo, Nescafe, Nutella, Kinder ve dünyanın seçkin markalarından orijinal ürünler.</p>
         </div>
@@ -964,23 +973,23 @@
 
       <div class="gallery-grid reveal">
         <div class="gallery-item">
-          <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/623366618_18165791860404339_5321931228432049891_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gFpqCiIDbqt8PmuwR03aW3e2fVM5USTn0GcLa754IRLnDic4FOfz07UIfyjl1ml6jQ&_nc_ohc=HO8e-6hZwGcQ7kNvwF_SyQw&_nc_gid=NTLU0ALHKPPWb6AGF_71cA&edm=APs17CUBAAAA&ccb=7-5&oh=00_Af-vyiV9kQi8AneAzLcMFhLgXc1RPBA_FXr14cX2ndaODQ&oe=6A252D19&_nc_sid=10d13b" alt="Kahvaltılık ürünler" />
+          <img src="img/ig_1.jpg" alt="Kahvaltılık ürünler" />
           <div class="gallery-overlay"><span>Kahvaltılık Ürünler</span></div>
         </div>
         <div class="gallery-item">
-          <img src="https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/626794959_18158719105422610_6979705486443240273_n.webp?stp=dst-jpg_e15_fr_p1080x1080_tt6&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_cat=110&_nc_oc=Q6cZ2gG6VxxM881nKMbVs9AG3jeDHWzqHkBfeflKZB6vYCOQKx3Fu3b1Tr8_Bds4nmRriqY&_nc_ohc=0T1uzbm0cHAQ7kNvwG1Rnzq&_nc_gid=4EgIJX9jBL5Ggzkg4_JYHQ&edm=APs17CUBAAAA&ccb=7-5&oh=00_Af_7tMW0ovjRfl_KCYZ6G3rMi0vnzUr56gcHZYh_bp5RGg&oe=6A250459&_nc_sid=10d13b" alt="Kayseri Pastırması" />
+          <img src="img/ig_3.webp" alt="Kayseri Pastırması" />
           <div class="gallery-overlay"><span>Kayseri Pastırması</span></div>
         </div>
         <div class="gallery-item">
-          <img src="https://scontent-lga3-1.cdninstagram.com/v/t51.2885-15/463882245_18269614510221177_4045494689961858293_n.webp?stp=dst-jpg_e15_fr_s1080x1080_tt6&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gFyTuT4AhlSSt2ddJp6Q52LMi_ufJfEOxi6awGTLhQc1fIR7n9l1m25up9xOoxSh8k&_nc_ohc=lopUj_tgFPEQ7kNvwFhu-k9&_nc_gid=mN4qti73-Aqzpq8x_6uZIQ&edm=APs17CUBAAAA&ccb=7-5&oh=00_Af85MF1AbX-KNfCoI8fhnbHV8ihLOYDlijI-uauXKz86sQ&oe=6A25121F&_nc_sid=10d13b" alt="Balık Yumurtası" />
+          <img src="img/ig_4.webp" alt="Balık Yumurtası" />
           <div class="gallery-overlay"><span>Balık Yumurtası</span></div>
         </div>
         <div class="gallery-item">
-          <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/652877314_18131685193527357_3171977173320655258_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gHp1BmBv9SQK2pVjSclRyKWG1_mtPyKHuMI93T-gP73lebZ34yLeE7SbUNs9KL8r9o&_nc_ohc=8rpHb0AwPVcQ7kNvwGkflQE&_nc_gid=uSNwYn9Pcvt0YQxAOIVnXQ&edm=APs17CUBAAAA&ccb=7-5&oh=00_Af_meVxbyDsnO50_MKP99n1Iby0THyfZdPWTuJYaAEgEAg&oe=6A250F4E&_nc_sid=10d13b" alt="İsli Çerkez Peyniri" />
+          <img src="img/ig_5.jpg" alt="İsli Çerkez Peyniri" />
           <div class="gallery-overlay"><span>İsli Çerkez Peyniri</span></div>
         </div>
         <div class="gallery-item">
-          <img src="https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/655112478_18128891170495610_7855514479460368236_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gHUKdxkY3yaZuArow4Z5HchC7tlAF560gakS7G8Z7Om0RK-Cfkwdv1UvMbF65MAa5A&_nc_ohc=AC_uC6TpDHEQ7kNvwH8EeSi&_nc_gid=_rGDiXBdt9TC8S_4UX4UQQ&edm=APs17CUBAAAA&ccb=7-5&oh=00_Af_7wCG7zwDD3dhv_PNdx6l8QWWXue0yEN240NAtWtNG1g&oe=6A2522E2&_nc_sid=10d13b" alt="Gravyer Peyniri" />
+          <img src="img/ig_11.jpg" alt="Gravyer Peyniri" />
           <div class="gallery-overlay"><span>Gravyer Peyniri</span></div>
         </div>
       </div>
